@@ -3,10 +3,10 @@ It’s hard to recognize your habits because a lot of your habits are unconsciou
 
 ## Goals/Philosophy
 **Agile Manifesto:**
-**Individuals and interactions** over processes and tools
-**Working software** over comprehensive documentation
-**Customer collaboration** over contract negotiation
-**Responding to change** over following a plan
+* **Individuals and interactions** over processes and tools
+* **Working software** over comprehensive documentation
+* **Customer collaboration** over contract negotiation
+* **Responding to change** over following a plan
 
 **Mottos:**
 * Prioritize transparency: "Once your pride gets involved, you'll fight tooth and nail to maintain your habits." -Atomic habits
