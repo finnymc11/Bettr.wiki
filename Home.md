@@ -1,11 +1,12 @@
 Welcome to the Bettr wiki!
 
-# HI
-## Hi
-### Hi
+# What is Bettr?
+Bettr is a mobile app that aims to track phone usage habits and makes suggestions based on these habits to reducing dopamine-driven phone addiction in users.
 
-**Goals/Philosophy**
-Problem we're trying to solve: dopamine-driven phone addiction -> anxiety, depressions, low productivity, social isolation, etc.
+Dopamine-driven phone addiction leads to anxiety, depressions, low productivity, social isolation, etc.
+
+# Goals/Philosophy
+
 Target audience: teenagers/young adults
 
 **Core Features**
