@@ -48,7 +48,7 @@ It’s hard to recognize your habits because a lot of your habits are unconsciou
 ## Notes
 * Name ideas: Integrity, Bettr, DoBetter, ClearMind, Clarity, PostivePressure, Impulse., DeStim
 * Dopamine-driven phone addiction leads to anxiety, depressions, low productivity, social isolation, etc.
-* Fighting dopamine addiction through **transparency**
+* Fighting dopamine addiction through transparency
 * It's like screen time for your iPhone on steroids
 * Think about the child-parent relationship. I want most of my stats shared but not all of them. 
 * Emoji used as progress indication? Maybe a score is better?
