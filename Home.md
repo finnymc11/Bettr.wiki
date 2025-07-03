@@ -1,4 +1,4 @@
-# What is Bettr?
+## What is Bettr?
 Bettr is a mobile app that aims to track phone usage habits and makes suggestions based on these habits to reducing dopamine-driven phone addiction in users.
 
 ## Goals/Philosophy
