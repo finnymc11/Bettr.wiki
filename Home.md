@@ -50,6 +50,24 @@ It’s hard to recognize your habits because a lot of your habits are unconsciou
 * In 2 months if you aren’t improving by 50% you get your money back. Convincing people they will get the value of the app. You will get rid of your screen time when you use this app for x amount of time.
 * Research UGC
 
+# Data
+Data Type | Example
+-- | --
+App category usage | 1h 10m on .socialNetworking
+Time per day | 5h 22m total screen time
+Most used category | .games
+Web domains visited | youtube.com, reddit.com
+Notifications received | 50 per day
+Device pickups | 92 pickups today
+
+DeviceActivity Framework: App category usage, Total screen time, Activity timeline
+FamilyControls Framework: Schedule app limits
+ManagedSettings Framework: Restrict access to apps during focus sessions, Track when apps are being used, Show "blocked app" overlays when apps are locked
+
+**Score Algorithm:**
+* Compare screen time data to the average person across all metrics
+_* Screen time after waking up or before bed <— hard to predict; needs health app stuff_
+
 # Notes
 * Name ideas: Integrity, Bettr, DoBetter, ClearMind, Clarity, PostivePressure, Impulse., DeStim
 * Dopamine-driven phone addiction leads to anxiety, depressions, low productivity, social isolation, etc.
