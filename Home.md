@@ -1,7 +1,7 @@
-## What is Bettr?
+# What is Bettr?
 It’s hard to recognize your habits because a lot of your habits are unconscious. Bettr is a mobile app that aims to track unconscious negative phone-usage habits and make suggestions, based on these habits, to **PREVENT dopamine-driven phone addiction** in users.
 
-## Goals/Philosophy
+# Goals/Philosophy
 **Agile Manifesto:**
 * **Individuals and interactions** over processes and tools
 * **Working software** over comprehensive documentation
@@ -18,21 +18,21 @@ It’s hard to recognize your habits because a lot of your habits are unconsciou
 * Who’s fitting into the health and wellness space? Hard working, determined, falling susceptible to screen time
 * Who is actually going to install this app?
 
-## Core Features
+# Core Features
 * Personal score for your habits analysis: screen health
 * Customizable group settings: Users can customize what they wanna share with the group. Like there could be fully transparent, only screen time, or like half transparent.
 * User should be able to see if they are meeting/exceeding/or failing to meet their goals
 * Provocative animation on the load up screen (Animation where your brain is heathy or gray (social media icons sucking the color out))
 * Suggestions: time blocking, setting goals
 
-## More Feature Ideas
+# More Feature Ideas
 * Weekly recap shared with your friends to limit social media addiction
 * Maybe a feed where there’s messages like “CJ was off his phone for 3 hours today” pops up or “Finbar was on tiktkok for 3 hours today”
 * Pie chart of app usage
 * Suggested friends/groups to add
 * Should we make recommendations like going outside?
 
-## Financial Model Ideas
+# Financial Model Ideas
 * 7-day free trial followed by $5 month
 * Premium features for $10
 
@@ -45,7 +45,7 @@ It’s hard to recognize your habits because a lot of your habits are unconsciou
 * In 2 months if you aren’t improving by 50% you get your money back. Convincing people they will get the value of the app. You will get rid of your screen time when you use this app for x amount of time.
 * Research UGC
 
-## Notes
+# Notes
 * Name ideas: Integrity, Bettr, DoBetter, ClearMind, Clarity, PostivePressure, Impulse., DeStim
 * Dopamine-driven phone addiction leads to anxiety, depressions, low productivity, social isolation, etc.
 * Fighting dopamine addiction through transparency
