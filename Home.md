@@ -23,7 +23,8 @@ It’s hard to recognize your habits because a lot of your habits are unconsciou
 * Customizable group settings: Users can customize what they wanna share with the group. Like there could be fully transparent, only screen time, or like half transparent.
 * User should be able to see if they are meeting/exceeding/or failing to meet their goals
 * Provocative animation on the load up screen (Animation where your brain is heathy or gray (social media icons sucking the color out))
-* Suggestions: time blocking, setting goals
+* Setting goals
+* Time blocker (says: Why?... are you opening this app)
 
 # More Feature Ideas
 * Weekly recap shared with your friends to limit social media addiction
