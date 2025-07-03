@@ -19,12 +19,14 @@ It’s hard to recognize your habits because a lot of your habits are unconsciou
 * Who is actually going to install this app?
 
 # Core Features
+* App blocker (says: Why?... are you opening this app)
+* Survey at the beginning: What do I want more time for? What do you do in your free time? more sleep? stronger relationships? more focus/less adhd?
 * Personal score for your habits analysis: screen health
 * Customizable group settings: Users can customize what they wanna share with the group. Like there could be fully transparent, only screen time, or like half transparent.
 * User should be able to see if they are meeting/exceeding/or failing to meet their goals
 * Provocative animation on the load up screen (Animation where your brain is heathy or gray (social media icons sucking the color out))
 * Setting goals
-* Time blocker (says: Why?... are you opening this app)
+* Log Progress
 
 # More Feature Ideas
 * Weekly recap shared with your friends to limit social media addiction
@@ -32,6 +34,8 @@ It’s hard to recognize your habits because a lot of your habits are unconsciou
 * Pie chart of app usage
 * Suggested friends/groups to add
 * Should we make recommendations like going outside?
+* Screen survey when opening up an app (how long? what is your purpose of opening app? I’m opening this app for 10 minutes to check X.)
+* Suggested settings to help with screen time: Toggle this to turn Off Non-Essential Notifications (Especially from social media, YouTube, or games)
 
 # Financial Model Ideas
 * 7-day free trial followed by $5 month
